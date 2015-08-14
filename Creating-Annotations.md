@@ -1,1 +1,2 @@
-a
+## Annotations
+Annotations show the concepts/objects that have been associated with the current object/concept, and suggestions that are likely to relate to the current item. You are encouraged to interact with these sections as you view objects and concepts. The quality of suggestions will improve as more annotations are made, until no useful annotations remain to be added.
