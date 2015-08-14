@@ -1,2 +1,4 @@
-## Concepts
-Pressing the create button on the concept index page or adding a concept directly from an object will allow you to create a new concept. You will be asked to describe the concept you wish to capture. This concept can be any detail you observe or infer from the object. Using a photo as an example, these details could include the location, notable objects or people in the photo, or the event during which it was taken.
+## Objects
+Pressing the create button on the objects overview page allows you to create a new object. You will be prompted to add the object's URL, which is typically of the form http://www.example.com/myimage.jpg. When finished, press the "Done" button to submit it to the database. SAGE allows you to add any type of digital object, from spreadsheets to web pages, audio files and video files. The only requirement is that they all must have a valid URL.
+
+Ensure that the URL you submit is publicly accessible. If you encounter issues with broken links in SAGE, check that you are using public links, and that the link leads directly to the file.
