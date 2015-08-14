@@ -7,5 +7,5 @@ An annotation can be contributed by pressing the "Add" button next to the concep
 ## Removing Annotations
 Removing an annotation follows a similar process. An annotation can be removed by pressing the "Add" button next to the concept or object in the suggestions list. The add button will stop being highlighted, indicating the annotation is deactivated.
 
-## Creating and Adding Annotations (Objects)
+## Quick Create
 Concepts can be quickly created and annotated to an object using the control at the top of the suggestion list whenever you are viewing an object.
