@@ -2,7 +2,7 @@
 SAGE allows algorithms to be contributed to its source code so that they can be compared. You will find these in the /lib/algorithms subdirectory. SAGE also allows the same evaluation code to be run against different algorithms. You'll find these in the /lib/evaluations subdirectory.
 
 ## Algorithms
-SAGE comes with a number of debugging algorithms, including algorithms that recommend none, random, annotated and all items as suggestions. SAGE also contains SAGA and its variants, as well as the Rank, Vote, RankPlus and VotePlus algorithms. 
+SAGE comes with a number of debugging algorithms, including algorithms that recommend none, shuffled, annotated and all items as suggestions. SAGE also contains SAGA and its variants, as well as the Rank, Vote, RankPlus and VotePlus algorithms. 
 
 Algorithms can be changed by going to any project, clicking "Edit", and then typing the name of the algorithm in the algorithm field. Visiting an object or concept, causing the suggestion mechanism to trigger, will indicate whether the specified algorithm was able to be used. To revert to defaults, simply leave the project's algorithm field blank.
 
