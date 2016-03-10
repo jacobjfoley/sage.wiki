@@ -58,9 +58,9 @@ Start the PostgreSQL service.
 
 Create roles.
 
-`su
-su - postgres -c psql
-create role sage createdb login;`
+`su`
+`su - postgres -c psql`
+`create role sage createdb login;`
 
 Test that everything works.
 
@@ -81,9 +81,9 @@ Next, we install Rails.
 
 You can test that everything is working by doing:
 
-`rails new app
-cd app
-rails s`
+`rails new app`
+`cd app`
+`rails s`
 
 ### Install SAGE
 We're now ready to download and set up SAGE.
@@ -108,16 +108,16 @@ Create the SAGE databases.
 
 `rake db:setup`
 
-Configure your local environment variables as per requirements:
+Configure your local environment variables (e.g. in your .bash_profile) as per requirements:
 
-`export S3_BUCKET=sage-une
-export AWS_REGION=ap-southeast-2
-export AWS_ACCESS_KEY_ID=[KEY]
-export AWS_SECRET_ACCESS_KEY=[KEY]
-export GOOGLE_API_KEY=[KEY]
-export GOOGLE_CLIENT_ID=[ID]
-export GOOGLE_CLIENT_SECRET=[KEY]
-export GOOGLE_REDIRECT_URI=[https://YOUR-APP.herokuapp.com/receive_oauth2]`
+`export S3_BUCKET=sage-une`
+`export AWS_REGION=ap-southeast-2`
+`export AWS_ACCESS_KEY_ID=[KEY]`
+`export AWS_SECRET_ACCESS_KEY=[KEY]`
+`export GOOGLE_API_KEY=[KEY]`
+`export GOOGLE_CLIENT_ID=[ID]`
+`export GOOGLE_CLIENT_SECRET=[KEY]`
+`export GOOGLE_REDIRECT_URI=[https://YOUR-APP.herokuapp.com/receive_oauth2]`
 
 Test that everything works.
 
