@@ -41,24 +41,30 @@ For a brand-new Fedora 23 virtual machine, the following steps can be followed t
 Firstly, we need to get our PostgreSQL database ready.
 
 Install the PostgreSQL client, server and development files.
+
 `sudo dnf install postgresql-server postgresql-devel`
 
 Set PostgreSQL to automatically start.
-sudo systemctl enable postgresql
+
+`sudo systemctl enable postgresql`
 
 Initialise a new PostgreSQL database.
-sudo postgresql-setup initdb
+
+`sudo postgresql-setup initdb`
 
 Start the PostgreSQL service.
-sudo systemctl start postgresql
+
+`sudo systemctl start postgresql`
 
 Create roles.
-su
+
+`su
 su - postgres -c psql
-create role sage createdb login;
+create role sage createdb login;`
 
 Test that everything works.
-psql --list
+
+`psql --list`
 
 
 
@@ -66,46 +72,53 @@ psql --list
 Now that we have our database prepared, we need to get Ruby on Rails up and running. This will involve installing Ruby, the Rails gem, and a number of dependencies for installing gems.
 
 Before we can use Rails, we install Ruby and some dependencies. 
-sudo dnf install ruby ruby-devel rubygem-nokogiri rpm-build sqlite-devel nodejs gcc-c++  
+
+`sudo dnf install ruby ruby-devel rubygem-nokogiri rpm-build sqlite-devel nodejs gcc-c++`
 
 Next, we install Rails.
-gem install rails
+
+`gem install rails`
 
 You can test that everything is working by doing:
-rails new app
+
+`rails new app
 cd app
-rails s
-
-
+rails s`
 
 ### Install SAGE
 We're now ready to download and set up SAGE.
 
 Fetch SAGE using Git.
-git clone http://www.github.com/thaumajig/sage
+
+`git clone http://www.github.com/thaumajig/sage`
 
 Install dependencies for SAGE.
-sudo dnf install ImageMagick-devel zlib-devel 
+
+`sudo dnf install ImageMagick-devel zlib-devel`
 
 We then install the gems used by SAGE.
-cd sage
-bundle install
+
+`cd sage
+bundle install`
 
 If your user account is not called "sage", configure your database.
 (e.g. change permissions to trust -- or find a better method)
 
 Create the SAGE databases.
-rake db:setup
+
+`rake db:setup`
 
 Configure your local environment variables as per requirements:
-export S3_BUCKET=sage-une
+
+`export S3_BUCKET=sage-une
 export AWS_REGION=ap-southeast-2
 export AWS_ACCESS_KEY_ID=[KEY]
 export AWS_SECRET_ACCESS_KEY=[KEY]
 export GOOGLE_API_KEY=[KEY]
 export GOOGLE_CLIENT_ID=[ID]
 export GOOGLE_CLIENT_SECRET=[KEY]
-export GOOGLE_REDIRECT_URI=[https://YOUR-APP.herokuapp.com/receive_oauth2]
+export GOOGLE_REDIRECT_URI=[https://YOUR-APP.herokuapp.com/receive_oauth2]`
 
 Test that everything works.
-rails s
+
+`rails s`
