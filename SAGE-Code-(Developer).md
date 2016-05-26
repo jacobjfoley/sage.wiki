@@ -111,8 +111,7 @@ We then install the gems used by SAGE.
 
 `bundle install`
 
-If your user account is not called "sage", configure your database's pg_hba.conf file which is probably in /var/.
-(e.g. change permissions to trust -- or find a better method)
+If your user account is not called "sage", configure your database's pg_hba.conf file, which probably lives in /var/lib/pgsql/data/ if you're using the default location (e.g. change permissions to trust -- or find a better method).
 
 Create the SAGE databases.
 
