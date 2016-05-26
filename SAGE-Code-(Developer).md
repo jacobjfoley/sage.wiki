@@ -64,10 +64,6 @@ Create roles.
 
 `create role sage createdb login;`
 
-Test that everything works.
-
-`psql --list`
-
 
 
 ### Ruby on Rails
@@ -75,13 +71,17 @@ Now that we have our database prepared, we need to get Ruby on Rails up and runn
 
 Before we can use Rails, we install Ruby and some dependencies. 
 
-`sudo dnf install ruby ruby-devel rubygem-nokogiri rpm-build sqlite-devel nodejs gcc-c++`
+`sudo dnf install ruby ruby-devel rpm-build sqlite-devel nodejs gcc-c++`
 
 Next, we install Rails.
 
 `gem install rails`
 
 You can test that everything is working by doing:
+
+`mkdir Apps`
+
+`cd Apps`
 
 `rails new app`
 
@@ -96,6 +96,11 @@ Fetch SAGE using Git.
 
 `git clone http://www.github.com/thaumajig/sage`
 
+You may also wish to configure Git if you haven't already.
+
+`git config --global user.name="FIRSTNAME LASTNAME"`
+`git config --global user.email="EMAIL@EXAMPLE.COM"`
+
 Install dependencies for SAGE.
 
 `sudo dnf install ImageMagick-devel zlib-devel`
@@ -106,7 +111,7 @@ We then install the gems used by SAGE.
 
 `bundle install`
 
-If your user account is not called "sage", configure your database.
+If your user account is not called "sage", configure your database's pg_hba.conf file which is probably in /var/.
 (e.g. change permissions to trust -- or find a better method)
 
 Create the SAGE databases.
