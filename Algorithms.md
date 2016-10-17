@@ -1,4 +1,3 @@
-## Comparison
 SAGE allows algorithms to be contributed to its source code so that they can be compared. You will find these in the /app/algorithms subdirectory. SAGE also allows the same evaluation code to be run against different algorithms. You'll find these in the /app/evaluations subdirectory.
 
 ## Algorithms
