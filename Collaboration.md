@@ -1,6 +1,6 @@
 A lot of good work can be performed in SAGE in a private collection, but if you have other people you'd like to share your project with in order to collaborate, you can use the key system to grant them access.
 
-## Generating And Redeeming Keys
+## Generating and Redeeming Keys
 To grant one of these levels of access to another user in SAGE, generate a key and sent it to them (e.g. via email). The same key can be used by any number of users once shared, so it is possible to share a key (such as the viewer key) on a public website to provide it to a large audience. Keys can be redeemed on the projects page once a user is logged in.
 
 ## Changing or Removing Keys
