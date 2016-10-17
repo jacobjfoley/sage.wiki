@@ -1,2 +1,0 @@
-## Analytics
-SAGE allows users to view a range of statistics on the active project using the analytics page. This is useful for describing the features of the project, such as its size and how thoroughly annotated it is.
