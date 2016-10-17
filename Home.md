@@ -1,31 +1,22 @@
 ## SAGE Guides Overview
 This wiki is the official guide to using SAGE. You can find help in the following sections:
 
-### Getting Started
-Instructions on accessing SAGE and getting started with a few basic premises.
+### First Steps
+For those who are new to SAGE and want to find out what it does and how to access it.
 
-* [Accessing SAGE](https://github.com/Thaumajig/sage/wiki/Accessing-SAGE)
-* [Overview of SAGE](https://github.com/Thaumajig/sage/wiki/Overview-of-SAGE)
-* [Overview of Projects](https://github.com/Thaumajig/sage/wiki/Overview-of-Projects)
-* [Overview of Navigation](https://github.com/Thaumajig/sage/wiki/Overview-of-Navigation)
+* [Getting Started](https://github.com/jacobjfoley/sage/wiki/Getting-Started)
 
-### Using SAGE
-Instructions on using SAGE in a personal project.
+### User Guide
+Instructions on using SAGE in a personal or collaborative project.
 
-* [Creating Projects](https://github.com/Thaumajig/sage/wiki/Creating-Projects)
-* [Creating Objects](https://github.com/Thaumajig/sage/wiki/Creating-Objects)
-* [Creating Concepts](https://github.com/Thaumajig/sage/wiki/Creating-Concepts)
-* [Creating Annotations](https://github.com/Thaumajig/sage/wiki/Creating-Annotations)
-
-### Advanced Concepts
-Instructions on using SAGE in a collaborative project and analysing the work that has been performed.
-
-* [Overview of Collaboration](https://github.com/Thaumajig/sage/wiki/Overview-of-Collaboration)
-* [Creating Keys](https://github.com/Thaumajig/sage/wiki/Creating-Keys)
-* [Overview of Analytics](https://github.com/Thaumajig/sage/wiki/Overview-of-Analytics)
+* [Projects](https://github.com/Thaumajig/sage/wiki/Creating-Projects)
+* [Objects](https://github.com/Thaumajig/sage/wiki/Creating-Objects)
+* [Concepts](https://github.com/Thaumajig/sage/wiki/Creating-Concepts)
+* [Annotations](https://github.com/Thaumajig/sage/wiki/Creating-Annotations)
+* [Collaboration](https://github.com/Thaumajig/sage/wiki/Overview-of-Collaboration)
 
 ### Research and Development
-Further information for developers and researchers. Use SAGE as the starting point for your own related research project and compare algorithm performance to help advance the state of the field.
+Additional information for developers and researchers.
 
-* [SAGE Code (Developer)](https://github.com/Thaumajig/sage/wiki/SAGE-Code-(Developer))
-* [SAGE Code (Researcher)](https://github.com/Thaumajig/sage/wiki/SAGE-Code-(Researcher))
+* [Algorithms](https://github.com/Thaumajig/sage/wiki/SAGE-Code-(Researcher))
+* [Development](https://github.com/Thaumajig/sage/wiki/SAGE-Code-(Developer))
