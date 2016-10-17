@@ -1,4 +1,4 @@
-Pressing the create button on the objects overview page allows you to create a new object. You will be prompted to add the object's URL, which is typically of the form http://www.example.com/myimage.jpg. When finished, press the "Done" button to submit it to the database. SAGE allows you to add any type of digital object, from spreadsheets to web pages, audio files and video files, the only requirement is that it has a valid URL. This said, SAGE is ideally suited to collections of images.
+Pressing the create button on the objects overview page allows you to create a new object. You will be prompted to add the object's URL, which is typically of the form `http://www.example.com/myimage.jpg`. When finished, press the "Done" button to submit it to the database. SAGE allows you to add any type of digital object, from spreadsheets to web pages, audio files and video files, the only requirement is that it has a valid URL. This said, SAGE is ideally suited to collections of images.
 
 SAGE makes it easy to import multiple objects at once, including folders of bookmarks. Just drag and drop the folder to the add object form.
 
