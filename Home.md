@@ -9,14 +9,14 @@ For those who are new to SAGE and want to find out what it does and how to acces
 ### User Guide
 Instructions on using SAGE in a personal or collaborative project.
 
-* [Projects](https://github.com/Thaumajig/sage/wiki/Creating-Projects)
-* [Objects](https://github.com/Thaumajig/sage/wiki/Creating-Objects)
-* [Concepts](https://github.com/Thaumajig/sage/wiki/Creating-Concepts)
-* [Annotations](https://github.com/Thaumajig/sage/wiki/Creating-Annotations)
-* [Collaboration](https://github.com/Thaumajig/sage/wiki/Overview-of-Collaboration)
+* [Projects](https://github.com/Thaumajig/sage/wiki/Projects)
+* [Objects](https://github.com/Thaumajig/sage/wiki/Objects)
+* [Concepts](https://github.com/Thaumajig/sage/wiki/Concepts)
+* [Annotations](https://github.com/Thaumajig/sage/wiki/Annotations)
+* [Collaboration](https://github.com/Thaumajig/sage/wiki/Collaboration)
 
 ### Research and Development
 Additional information for developers and researchers.
 
-* [Algorithms](https://github.com/Thaumajig/sage/wiki/SAGE-Code-(Researcher))
-* [Development](https://github.com/Thaumajig/sage/wiki/SAGE-Code-(Developer))
+* [Algorithms](https://github.com/Thaumajig/sage/wiki/Algorithms)
+* [Development](https://github.com/Thaumajig/sage/wiki/Development)
