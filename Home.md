@@ -1,4 +1,4 @@
-## SAGE Guides Overview
+### SAGE Wiki
 This wiki is the official guide to using SAGE. You can find help in the following sections:
 
 ### First Steps
