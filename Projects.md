@@ -8,8 +8,12 @@ Once you've created your project, you'll be moved to the project notes page. If 
 ## Importing and Exporting Projects
 Projects can be exported as a CSV file, composed of multiple lines of the format:
 
-`"http://example.com/image.jpg", "An annotation about this image."
-"http://example.com/image.jpg", "Another annotation about this image."
+`"Object URL", "Concept"`
+
+For example:
+
+`"http://example.com/image1.jpg", "An annotation about this image."
+"http://example.com/image1.jpg", "Another annotation about this image."
 "http://example.com/image2.jpg", "An annotation about this image."` 
 
 This is a simple format, but is flexible to work with. Consider the scenario where you want to import data from SAGE into a different program on your computer; you can manipulate the data in a spreadsheet application to get it into a format that the other program will accept, then manipulate the output back into the original format to import it back into SAGE. Another scenario might be if you wanted to combine two SAGE projects together; just export both projects, then import the CSV files into a new project.
