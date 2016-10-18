@@ -14,8 +14,8 @@ Instructions on using SAGE in a personal or collaborative project.
 * [Annotations](https://github.com/Thaumajig/sage/wiki/Annotations)
 * [Collaboration](https://github.com/Thaumajig/sage/wiki/Collaboration)
 
-## Research and Development
-Additional information for developers and researchers.
+## Advanced Topics
+Additional information for researchers and developers.
 
 * [Algorithms](https://github.com/Thaumajig/sage/wiki/Algorithms)
 * [Development](https://github.com/Thaumajig/sage/wiki/Development)
