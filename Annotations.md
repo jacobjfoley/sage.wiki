@@ -1,4 +1,4 @@
-Annotations link concepts and objects together, and SAGE supports your work by providing annotation suggestions that are likely to relate to the item currently being viewed. You are encouraged to interact with these sections as you view objects and concepts. The quality of suggestions will improve as more annotations are made, until no useful annotations remain to be added.
+Annotations link concepts and objects together, and SAGE supports your work by providing annotation suggestions that are likely to relate to the item currently being viewed. It is ideal to add new annotations or accept suggestions as you explore a collection, following the Boy Scout Rule of "leave it better than you found it".
 
 ## Adding and Removing Annotations
 An annotation can be contributed by pressing the button next to the concept or object in the suggestions list. The button will be highlighted, indicating that the annotation is active. Pressing the button next to the concept or object in the suggestions list a second time will stop the button being highlighted, indicating the annotation has been removed.
