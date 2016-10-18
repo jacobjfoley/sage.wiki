@@ -1,6 +1,6 @@
 For development purposes, SAGE can be run on your local machine using Vagrant, which allows a virtual machine to be created and provisioned using the Vagrantfile included with the SAGE source code. Once Vagrant is installed on your computer, open a terminal in the SAGE directory and type `vagrant up` to begin the setup process. This can take several minutes, and will also create a local database for you to use in the virtual machine. Using `vagrant ssh` will allow you to access the machine, `vagrant stop` will stop the machine, and `vagrant destroy` will remove the machine entirely. 
 
-SAGE ties in to several external services. You'll need to register for accounts on Amazon S3 Web Storage and Google Developers (for Drive access). From these, you will need the following environment variables to be configured (e.g. in your .bash_profile file):
+SAGE ties in to several external services. You'll need to register for accounts on Amazon (for S3 Web Storage) and Google Developer consoles (for Drive access). From these, you will need the following environment variables to be configured (e.g. in your .bash_profile file):
 
 * export S3_BUCKET=sage-une
 * export AWS_REGION=ap-southeast-2
@@ -11,7 +11,7 @@ SAGE ties in to several external services. You'll need to register for accounts 
 * export GOOGLE_CLIENT_SECRET=[KEY]
 * export GOOGLE_REDIRECT_URI=[https://YOUR-APP.herokuapp.com/receive_oauth2]
 
-Note that the Google Drive import feature is, due to the redirect URL, much easier to use on Heroku than locally.
+Note that the Google Drive import feature is, due to the redirect URL, much easier to use on a web-accessible server than locally.
 
 To run SAGE, first ssh into the virtual machine and configure the required environment variables, then start a web server in a terminal tab on the virtual machine using `rails s -b 0.0.0.0`. You will also need a worker to process jobs such as generating thumbnails for objects, which can be created via `rake jobs:work` in another terminal tab on the virtual machine. SAGE can then be accessed by navigating to http://localhost:3000 on your host machine.
 
