@@ -1,4 +1,4 @@
-SAGE allows algorithms to be contributed to its source code so that they can be compared. You will find these in the /app/algorithms subdirectory. SAGE also allows the same evaluation code to be run against different algorithms. You'll find these in the /app/evaluations subdirectory.
+SAGE allows algorithms to be added to its source code so that they can be used for different types of projects or compared against one another. You will find these in the /app/algorithms subdirectory. SAGE also allows the same evaluation code to be run against different algorithms. You'll find these in the /app/evaluations subdirectory. These features require you to have access to the server that is running your copy of SAGE and a degree of familiarity with programming.
 
 ## Algorithms
 SAGE comes with a number of debugging algorithms, including algorithms that recommend none, shuffled, annotated and all items as suggestions. SAGE also contains SAGA and its variants, as well as the Rank, Vote, RankPlus and VotePlus algorithms. 
