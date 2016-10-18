@@ -7,9 +7,3 @@ SAGE is ideally suited to large digital photo collections where each photograph 
 
 ## Registering for an Account
 You can register as a user of SAGE by visiting the SAGE homepage and selecting "Register". New users will need to read and agree to the Participant Information Sheet before they can use SAGE, which grants permission for the user's contributions to be used in research projects.
-
-## Navigation
-SAGE can be navigated using the controls running along the site's header, or via the sidebar when the user is viewing a specific project. The header links allow a user to register, log in and log out. It also allows a user to view their profile, provide feedback, read these guides and view a list of the projects they have created or joined. Once a user has selected a project, the sidebar allows a user to navigate between the project's notes page, the objects and concepts in the project, and statistics about the project.
-
-## An Overview of Projects
-Projects are a collection of objects and concepts that have been added by users, and are usually based around a particular theme or topic that is being investigated. Projects are independent of one another, and are only visible to the users who have been granted access. A user may participate in multiple projects. Projects are owned by one or more users who act as administrators. Projects may also have several contributors, annotators or viewers, who are users who participate in the project in a given capacity.
